@@ -1,2 +1,6 @@
 - [Database API Documentation](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/Database-API-Documentation)
   - [General Endpoint Details](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/General-Endpoint-Details)
+  - Account Related Endpoints
+    - [User Endpoints](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/User-Endpoints)
+    - [Posts Endpoints](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/Posts-Endpoints)
+    - [Comments Endpoints](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/Comments-Endpoints)
