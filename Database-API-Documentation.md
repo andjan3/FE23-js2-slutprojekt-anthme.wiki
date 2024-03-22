@@ -33,10 +33,10 @@ After starting the server, you can make requests to http://localhost:3000/.
 
 #### User
 
-- [Create Account](#createAccount): `POST /users`
-- [Delete Account](#deleteAccount): `DELETE /users/{user-id}`
-- [Get All Posts by User](#getAllPosts): `GET /users/{user-id}/posts`
-- [Get All Comments by User](#getAllComments): `GET /users/{user-id}/comments`
+- [Create Account](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/User-Endpoints#create-account): `POST /users`
+- [Delete Account](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/User-Endpoints#delete-account): `DELETE /users/{user-id}`
+- [Get All Posts by User](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/User-Endpoints#get-all-posts-by-user): `GET /users/{user-id}/posts`
+- [Get All Comments by User](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/User-Endpoints#get-all-comments-by-user): `GET /users/{user-id}/comments`
 
 #### Posts
 
