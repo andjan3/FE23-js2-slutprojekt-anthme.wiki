@@ -1,0 +1,2 @@
+- [Database API Documentation](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/Database-API-Documentation)
+  - [General Endpoint Details](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/General-Endpoint-Details)
