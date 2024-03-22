@@ -20,14 +20,14 @@ After starting the server, you can make requests to http://localhost:3000/.
 
 ### General
 
-- [Get All Accounts](#getAllAccounts): `GET /users`
-- [Get Account by Id](#getOneAccount): `GET /users/{user-id}`
+- [Get All Accounts](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/General-Endpoint-Details#get-all-accounts-): `GET /users`
+- [Get Account by Id](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/General-Endpoint-Details#get-all-accounts): `GET /users/{user-id}`
 
-- [Get All Posts](#getAllPosts): `GET /posts`
-- [Get Post by Id](#getOnePost): `GET /posts/{post-id}`
+- [Get All Posts](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/General-Endpoint-Details#get-all-accounts): `GET /posts`
+- [Get Post by Id](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/General-Endpoint-Details#get-all-accounts): `GET /posts/{post-id}`
 
-- [Get All Comments](#getAllComments): `GET /comments`
-- [Get Comment by Id](#getOneComment): `GET /comments/{comment-id}`
+- [Get All Comments](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/General-Endpoint-Details#get-all-accounts): `GET /comments`
+- [Get Comment by Id](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/General-Endpoint-Details#get-one-comment-): `GET /comments/{comment-id}`
 
 ### Account Related
 
