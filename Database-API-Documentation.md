@@ -40,8 +40,8 @@ After starting the server, you can make requests to http://localhost:3000/.
 
 #### Posts
 
-- [Create Post](#createPost): `POST /users/{user-id}/posts`
-- [Delete Post](#deletePost): `DELETE /users/{user-id}/posts/{post-id}`
+- [Create Post](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/Posts-Endpoints#create-post): `POST /users/{user-id}/posts`
+- [Delete Post](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/Posts-Endpoints#delete-post): `DELETE /users/{user-id}/posts/{post-id}`
 
 #### Comments
 
