@@ -45,5 +45,5 @@ After starting the server, you can make requests to http://localhost:3000/.
 
 #### Comments
 
-- [Create Comment](#createComment): `POST /posts/{post-id}/users/{user-id}/comments`
-- [Delete Comment](#deleteComment): `POST /posts/{post-id}/users/{user-id}/comments/{comment-id}`
+- [Create Comment](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/Comments-Endpoints#create-comment): `POST /posts/{post-id}/users/{user-id}/comments`
+- [Delete Comment](https://github.com/andjan3/FE23-js2-slutprojekt-anthme/wiki/Comments-Endpoints#delete-comment): `POST /posts/{post-id}/users/{user-id}/comments/{comment-id}`
