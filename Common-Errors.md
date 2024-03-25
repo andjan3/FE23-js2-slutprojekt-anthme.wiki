@@ -4,7 +4,7 @@ These are common errors that may be returned as responses:
 
 **Code**: `400 Bad request`
 
-**When**: Request is missing `title`, `body`, and/or `category` in request body, or contains additional fields.
+**When**: Request is missing required fields in the request body, or contains additional fields.
 
 **Content**:
 
