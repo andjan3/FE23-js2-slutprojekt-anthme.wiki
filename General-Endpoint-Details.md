@@ -14,7 +14,7 @@
 ---
 
 
-# Get One Account <a id="getOneAccount"></a>
+# Get Account By Id
 
 **URL**: `http://localhost:3000/users/{user-id}`
 
@@ -36,6 +36,35 @@
 {
   "code": 404,
   "message": "Item with id {user-id} not found"
+}
+```
+
+
+---
+
+
+# Get Account By Username
+
+**URL**: `http://localhost:3000/users/username/{username}`
+
+**Method**: `GET`
+
+## Success Response
+
+**Code**: `200 ok`
+
+**Content Structure**: `{user}`
+
+## Failure
+
+**Code**: `404 not found`
+
+**Content**:
+
+```json
+{
+  "code": 404,
+  "message": "User not found"
 }
 ```
 
