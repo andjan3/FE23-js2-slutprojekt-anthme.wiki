@@ -161,3 +161,23 @@
   "message": "Item with id {comment-id} not found"
 }
 ```
+
+
+
+---
+
+
+
+# Get All Categories
+
+**URL**: `http://localhost:3000/categories`
+
+**Method**: `GET`
+
+## Success Response
+
+**Code**: `200 ok`
+
+**Content Structure**: `["Food", "Music", ...]`
+
+
