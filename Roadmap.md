@@ -11,8 +11,8 @@
 - 📁 Modules
   - api.ts
   - 📁 utilities
-    - file1.ts
-    - file2.ts
+    - convertToStringUtils.ts
+    - cookieUtils.ts
     - and all other utility files...
   - 📁 pages
     - 📁 components
