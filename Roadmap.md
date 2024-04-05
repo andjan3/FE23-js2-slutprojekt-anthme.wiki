@@ -13,10 +13,7 @@
       - 📁 components: Contains all reusable components utilized across the different pages. This can include headers, footers, nav etc.    
         - 📁 templates: Contains templates for various parts of the website. Each file consists of HTML strings of different components.
   - 📁 utilities: includes all helper functions and tools supporting various aspects of the website.
-     
-        
-
-   
+    
 
 ## Back end  
 - 📁 Src  
