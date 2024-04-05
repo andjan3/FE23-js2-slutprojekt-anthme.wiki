@@ -1,7 +1,7 @@
 ## Front end
 - 📁 Src
   - Index.html
-  - main.ts: Initializes the application by setting up the router and importing necessary styles.
+  - main.ts: Initializes the application by setting up the router.
   - router.ts : Router handles all url path and displays corresponding page. Uses the Navigo library for routing functionality.
   - 📁 CSS
     - style.css (Imports all other CSS-files that is located in 'CSS'-folder.)
@@ -23,10 +23,10 @@
        the database.
   - 📁 modules  
     - apiRouter.ts: routes all endpoints.  
-    - CustomError.ts: Creates and manage custom errors with specific HTTP status codes and messages.
+    - CustomError.ts: Handles all errors thrown to the DB.
     - dataAccess.ts: handles all reading and writing to database  
     - utils.ts: Contains utility functions for common operations such as array manipulation and error handling. 
-    - 📁 middleware: handles all validation of requests, adds short userinfo to request, adds timestamp to request.  
+    - 📁 middleware: Contain all modules that handles middlewares.  
         
      - 📁 requestHandlers: This folder contains separate modules for handling requests related to categories, comments, cookies, posts, and users.
 
