@@ -85,7 +85,7 @@
        - addTimestamp.ts  
        - addUserInfo.ts  
        - validator.ts   
-    - 📁 requestHandlers  
+     - 📁 requestHandlers  
        - categoriesReqHandlers.ts  
        - commentsReqHandlers.ts  
        - cookiesReqHandlers.ts  
