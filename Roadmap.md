@@ -1,96 +1,37 @@
 ## Front end
 - 📁 Src
   - Index.html
-  - main.ts
-  - router.ts
+  - main.ts: Initializes the application by setting up the router and importing necessary styles.
+  - router.ts : Router handles all url path and displays corresponding page. Uses the Navigo library for routing functionality.
   - 📁 CSS
     - style.css (Imports all other CSS-files that is located in 'CSS'-folder.)
   - 📁 img
     - all images
   - 📁 Modules
-  - api.ts
-  - 📁 pages
-     - displayCreatePostPage.ts
-     - displayHomePage.ts
-     - displayLandingPage.ts
-     - displayPostPage.ts
-     - displayProfilePage.ts
-     - displayUsersPage.ts  
-     - 📁 components
-       - CategoryProfile.ts
-       - CommentFooter.ts
-       - CreatePostFormDropdown.ts
-       - DeleteContentBtn.ts  
-       - DropdownElement.ts  
-       - Header.ts  
-       - MainFeed.ts  
-       - MainNav.ts  
-       - Noticeboard.ts  
-       - PageLayout.ts  
-       - PostForm.ts  
-       - PostPreview.ts  
-       - Sidebar.ts  
-       - UserDirectory.ts  
-       - UserList.ts  
-       - UserNoticeboard.ts  
-       - 📁 templates  
-         - category-profile.ts  
-         - comment-footer.ts  
-         - delete-content-btn.ts  
-         - dropdown.ts  
-         - landing-page.ts  
-         - main-aside.ts  
-         - main-feed.ts  
-         - main-header.ts  
-         - main-nav.ts  
-         - noticeboard.ts  
-         - post-form-dropdown.ts  
-         - post-form.ts  
-         - post-page.ts  
-         - post-preview.ts  
-         - profile-page.ts  
-         - rating-element.ts  
-         - sort-dropdown.ts  
-         - user-list.ts  
-         - user-profile.ts  
-  - 📁 utilities
-     - convertToStringUtils.ts
-     - cookieUtils.ts
-     - footerContentUtils.ts   
-     - loggedInUserUtils.ts  
-     - templateUtils.ts  
-     - textColorUtils.ts  
-     - types.ts  
-      - userImgUtils.ts
+    - api.ts: API sends User, Post, Comment, Category, Cookie requests to our Backend.
+    - 📁 pages: Contains all pages that are responsible for rendering the site. 
+      - 📁 components: Contains all reusable components utilized across the different pages. This can include headers, footers, nav etc.    
+        - 📁 templates: Contains templates for various parts of the website. Each file consists of HTML strings of different components.
+  - 📁 utilities: includes all helper functions and tools supporting various aspects of the website.
+     
         
 
    
 
 ## Back end  
 - 📁 Src  
-  - index.ts  
-  - server.ts  
-  - 📁 db  
-    - DBTypes.ts  
-    - users.json  
-    - posts.json  
-    - comments.json  
-    - categories.json  
+  - index.ts: Initializes the application by starting the server.
+  - server.ts: Declares all middleware, routes and afterware.
+  - 📁 db: Manages the database-related functionality and stores data in JSON format. Also contains types used to define the structure of data stored in 
+       the database.
   - 📁 modules  
-    - apiRouter.ts  
-    - CustomError.ts  
-    - dataAccess.ts  
-    - utils.ts  
-    - 📁 middleware  
-       - addTimestamp.ts  
-       - addUserInfo.ts  
-       - validator.ts   
-     - 📁 requestHandlers  
-       - categoriesReqHandlers.ts  
-       - commentsReqHandlers.ts  
-       - cookiesReqHandlers.ts  
-       - postsReqHandlers.ts  
-       - usersReqHandlers.ts
+    - apiRouter.ts: routes all endpoints.  
+    - CustomError.ts: Creates and manage custom errors with specific HTTP status codes and messages.
+    - dataAccess.ts: handles all reading and writing to database  
+    - utils.ts: Contains utility functions for common operations such as array manipulation and error handling. 
+    - 📁 middleware: handles all validation of requests, adds short userinfo to request, adds timestamp to request.  
+        
+     - 📁 requestHandlers: This folder contains separate modules for handling requests related to categories, comments, cookies, posts, and users.
 
 
 
