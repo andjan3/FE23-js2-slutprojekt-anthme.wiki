@@ -66,7 +66,31 @@
 
    
 
-## Back end
+## Back end  
+- 📁 Src  
+  - index.ts  
+  - server.ts  
+  - 📁 db  
+    - DBTypes.ts  
+    - users.json  
+    - posts.json  
+    - comments.json  
+    - categories.json  
+  - 📁 modules  
+    - apiRouter.ts  
+    - CustomError.ts  
+    - dataAccess.ts  
+    - utils.ts  
+    - 📁 middleware  
+       - addTimestamp.ts  
+       - addUserInfo.ts  
+       - validator.ts   
+    - 📁 requestHandlers  
+       - categoriesReqHandlers.ts  
+       - commentsReqHandlers.ts  
+       - cookiesReqHandlers.ts  
+       - postsReqHandlers.ts  
+       - usersReqHandlers.ts
 
 
 
